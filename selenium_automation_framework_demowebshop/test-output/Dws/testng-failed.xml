@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Dws]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.demowebshop.register.Register_test">
+        <methods>
+          <include name="cofigAfterTest"/>
+          <include name="cofigBeforeClass"/>
+          <include name="cofigAfterMethod"/>
+          <include name="cofigBeforeTest"/>
+          <include name="cofigAfterSuite"/>
+          <include name="cofigAfterClass"/>
+          <include name="cofigBeforeMethod"/>
+          <include name="cofigBeforeSuite"/>
+          <include name="registerAsNewUser"/>
+        </methods>
+      </class> <!-- com.demowebshop.register.Register_test -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Dws] -->
